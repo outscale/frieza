@@ -33,10 +33,13 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sts v1.41.0 // indirect
 	github.com/aws/smithy-go/aws-http-auth v1.2.1 // indirect
 	github.com/benbjohnson/clock v1.3.0 // indirect
+	github.com/elazarl/goproxy v1.9.5 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
 	github.com/hashicorp/go-retryablehttp v0.7.8 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/oapi-codegen/runtime v1.7.0 // indirect
 	go.uber.org/ratelimit v0.3.1 // indirect
+	golang.org/x/net v0.50.0 // indirect
+	golang.org/x/text v0.40.0 // indirect
 )

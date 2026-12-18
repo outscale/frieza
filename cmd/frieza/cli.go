@@ -52,6 +52,7 @@ func cliRoot() cli.App {
 		WithCommand(cliSnapshot()).
 		WithCommand(cliClean()).
 		WithCommand(cliNuke()).
+		WithCommand(cliProxy()).
 		WithCommand(cliProvider()).
 		WithCommand(cliConfig()).
 		WithCommand(cliVersion())

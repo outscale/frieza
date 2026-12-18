@@ -77,6 +77,11 @@ func clean(customConfigPath string, snapshotName *string, plan, autoApprove, jso
 		}
 
 		provider := &providers[idx]
+		if snapshot.Captured {
+			objectsCount += ObjectsCount(&data.Objects)
+			destroyer.add(profile, provider, &data.Objects)
+			continue
+		}
 		currentObjects, err := ReadObjects(ctx, provider, snapshot.Filters)
 		if err != nil {
 			log.Fatalf("Error reading objects: %v", err)
