@@ -244,6 +244,9 @@ func snapshotUpdate(customConfigPath string, snapshotName *string, incrementalUp
 	if snapshot, err = SnapshotLoad(*snapshotName, config); err != nil {
 		log.Fatalf("Snapshot %s does not exist", *snapshotName)
 	}
+	if snapshot.Captured {
+		cliFatalf(false, "cannot update a capture")
+	}
 
 	ctx := context.Background()
 

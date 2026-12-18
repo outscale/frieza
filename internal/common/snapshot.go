@@ -13,12 +13,13 @@ import (
 type Objects = map[ObjectType][]Object
 
 type Snapshot struct {
-	Version int                     `json:"version"`
-	Name    string                  `json:"name"`
-	Date    string                  `json:"date"`
-	Data    []SnapshotData          `json:"data"`
-	Filters *ResourceFilterEnvelope `json:"filters"`
-	Config  *Config                 `json:"-"`
+	Version  int                     `json:"version"`
+	Name     string                  `json:"name"`
+	Date     string                  `json:"date"`
+	Captured bool                    `json:"captured,omitempty"`
+	Data     []SnapshotData          `json:"data"`
+	Filters  *ResourceFilterEnvelope `json:"filters"`
+	Config   *Config                 `json:"-"`
 }
 
 type SnapshotData struct {
